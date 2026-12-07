@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{c as t,t as n}from"./react-EGAd0xSW.js";function r(e){return t()?{}:{initial:e,animate:{opacity:1,x:0,y:0},transition:{duration:.2,ease:[.4,0,.2,1]}}}function i(){return(i=e((()=>{n()})))()}export{r as n,i as t};
